@@ -5,7 +5,7 @@
 
 I am a software developer and technology entrepreneur passionate about building practical digital solutions that help businesses, schools and organizations improve efficiency through technology.
 
-As the founder of **H eruwa Technologies**, I lead the development of software solutions, web applications, business automation systems and digital platforms.
+As the founder of **Heruwa Technologies**, I lead the development of software solutions, web applications, business automation systems and digital platforms.
 
 ## 🚀 About Me
 
